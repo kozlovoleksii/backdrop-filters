@@ -1,0 +1,21 @@
+.footer {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-size: 14px;
+}
+
+.footer__link {
+  color: #ffbdbd;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(4px);
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 182, 193, 0.3);
+}
+
+.footer__link:hover {
+  color: white;
+  background-color: rgba(255, 182, 193, 0.1);
+}

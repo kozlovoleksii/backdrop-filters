@@ -1,0 +1,82 @@
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80")
+    no-repeat center center fixed;
+  background-size: cover;
+  gap: 40px;
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.overlay {
+  font-size: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 500px;
+  height: 300px;
+  padding: 10px;
+  border-radius: 20px;
+  text-align: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-color: rgba(255, 192, 203, 0.05);
+  border: 1px solid rgba(255, 192, 203, 0.2);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.controls__btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(3px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.controls__btn--active {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: white;
+}
+
+.controls__btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateX(5px);
+}
+
+.controls__btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px white;
+}
+
+.controls__reset {
+  margin-top: 20px;
+  font-size: 14px;
+  padding: 8px 16px;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.6);
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.controls__reset:hover {
+  color: white;
+  border-color: white;
+  background-color: rgba(255, 255, 255, 0.05);
+}
